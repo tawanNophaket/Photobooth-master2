@@ -1,23 +1,14 @@
-# Photobooth
+# Photobooth App (`Photobooth-master`)
 
-## Set up
-### Create env
-``` bash
+See the repository root [README.md](../README.md) for full architecture details, frame templates, and camera notes.
+
+## Quick Start
+
+```bash
 conda create --name photobooth python=3.11
-```
-``` bash
 conda activate photobooth
-```
-### Install requirements
-``` bash
-pip install requirements.txt
-```
-Install pytorch cuda seperately
-``` bash
-pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126
-```
-
-## How to use
-``` bash
+pip install -r requirements.txt
+pip install mediapipe pillow
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
 python main.py
 ```
